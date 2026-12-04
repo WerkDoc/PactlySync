@@ -19,7 +19,7 @@ export function ContractListItem({ contract: c, onOpen }: { contract: Contract; 
         type="button"
         onClick={onOpen}
         className={cn(
-          'flex w-full items-center gap-4 px-4 py-4 text-left transition-colors hover:bg-slate-50 sm:px-5 dark:hover:bg-white/[0.03]',
+          'flex w-full items-center gap-4 px-4 py-4 text-left transition-colors hover:bg-stone-50 sm:px-5 dark:hover:bg-white/[0.03]',
           cancelled && 'opacity-60',
         )}
       >
@@ -28,12 +28,12 @@ export function ContractListItem({ contract: c, onOpen }: { contract: Contract; 
           <p className="flex items-center gap-2 truncate font-medium">
             <span className="truncate">{c.name}</span>
             {c.isSample && (
-              <span className="shrink-0 rounded-md bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-slate-500 dark:bg-white/5 dark:text-slate-400">
+              <span className="shrink-0 rounded-md bg-stone-100 px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-stone-500 dark:bg-white/5 dark:text-stone-400">
                 Beispiel
               </span>
             )}
           </p>
-          <p className="mt-0.5 truncate text-sm text-slate-500 dark:text-slate-400">
+          <p className="mt-0.5 truncate text-sm text-stone-500 dark:text-stone-400">
             {cancelled ? 'Gekündigt' : <>Frist <span className="tabular-nums">{formatDateDE(info.deadline)}</span></>}
             <span className="hidden sm:inline"> · {c.provider || INTERVAL_LABELS[c.interval]}</span>
           </p>
@@ -41,7 +41,7 @@ export function ContractListItem({ contract: c, onOpen }: { contract: Contract; 
         <div className="flex shrink-0 flex-col items-end gap-1.5">
           <span className="font-semibold tabular-nums">
             {money(monthlyCost(c))}
-            <span className="text-xs font-normal text-slate-400"> /M</span>
+            <span className="text-xs font-normal text-stone-400"> /M</span>
           </span>
           <DaysBadge status={status} daysLeft={info.daysLeft} />
         </div>

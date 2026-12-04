@@ -7,10 +7,10 @@ type Size = 'sm' | 'md';
 
 const VARIANTS: Record<Variant, string> = {
   primary:
-    'bg-slate-900 text-white hover:bg-slate-800 dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400',
+    'bg-linear-to-b from-brand-400 to-brand-500 text-stone-950 shadow-sm shadow-brand-700/20 hover:from-brand-300 hover:to-brand-400 dark:shadow-none',
   secondary:
-    'bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-800 dark:text-slate-200 dark:ring-white/10 dark:hover:bg-slate-700',
-  ghost: 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5',
+    'bg-white text-stone-700 ring-1 ring-stone-200 hover:bg-stone-50 dark:bg-stone-800 dark:text-stone-200 dark:ring-white/10 dark:hover:bg-stone-700',
+  ghost: 'text-stone-600 hover:bg-stone-100 dark:text-stone-300 dark:hover:bg-white/5',
   danger: 'text-rose-600 hover:bg-rose-50 dark:text-rose-400 dark:hover:bg-rose-500/10',
 };
 
@@ -31,7 +31,7 @@ export function Button({ variant = 'primary', size = 'md', icon: Icon, className
       type="button"
       className={cn(
         'inline-flex shrink-0 items-center justify-center rounded-xl font-medium transition-colors',
-        'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500',
+        'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500',
         'disabled:pointer-events-none disabled:opacity-50',
         VARIANTS[variant],
         SIZES[size],
@@ -52,9 +52,9 @@ export function IconButton({ icon: Icon, label, className, ...props }: Omit<Prop
       aria-label={label}
       title={label}
       className={cn(
-        'inline-flex size-10 items-center justify-center rounded-xl text-slate-500 transition-colors',
-        'hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white',
-        'focus-visible:outline-2 focus-visible:outline-emerald-500',
+        'inline-flex size-10 items-center justify-center rounded-xl text-stone-500 transition-colors',
+        'hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-white/5 dark:hover:text-white',
+        'focus-visible:outline-2 focus-visible:outline-brand-500',
         className,
       )}
       {...props}

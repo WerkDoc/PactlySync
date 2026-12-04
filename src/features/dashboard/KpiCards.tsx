@@ -1,5 +1,6 @@
 import { CalendarRange, FileCheck2, Wallet, type LucideIcon } from 'lucide-react';
 import { Card } from '../../components/Card';
+import { cn } from '../../lib/cn';
 import type { CostSummary } from '../../lib/contractMath';
 import { useSettings } from '../settings/SettingsProvider';
 
@@ -32,19 +33,32 @@ interface KpiProps {
 
 function Kpi({ icon: Icon, label, value, hint, emphasis, className }: KpiProps) {
   return (
-    <Card className={`p-5 sm:p-6 ${className ?? ''}`}>
-      <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+    <Card
+      className={cn(
+        'p-5 sm:p-6',
+        emphasis &&
+          'relative overflow-hidden bg-linear-to-br from-stone-900 via-[#2a160d] to-[#4a2a12] text-white ring-brand-900/40 dark:ring-brand-400/15',
+        className,
+      )}
+    >
+      {emphasis && (
+        <div aria-hidden className="pointer-events-none absolute -right-16 -top-20 size-56 rounded-full bg-brand-400/20 blur-3xl" />
+      )}
+      <div className={cn('relative flex items-center gap-2', emphasis ? 'text-brand-200/80' : 'text-stone-500 dark:text-stone-400')}>
         <Icon className="size-4" strokeWidth={1.75} aria-hidden />
         <span className="text-xs font-medium sm:text-sm">{label}</span>
       </div>
       <p
-        className={`mt-3 font-semibold tracking-tight tabular-nums ${
-          emphasis ? 'text-3xl sm:text-4xl' : 'text-xl sm:text-2xl lg:text-3xl'
-        }`}
+        className={cn(
+          'relative mt-3 font-semibold tracking-tight tabular-nums',
+          emphasis
+            ? 'bg-linear-to-r from-brand-200 via-brand-300 to-brand-400 bg-clip-text text-3xl text-transparent sm:text-4xl'
+            : 'text-xl sm:text-2xl lg:text-3xl',
+        )}
       >
         {value}
       </p>
-      <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">{hint}</p>
+      <p className={cn('relative mt-1 text-xs', emphasis ? 'text-brand-100/50' : 'text-stone-400 dark:text-stone-500')}>{hint}</p>
     </Card>
   );
 }

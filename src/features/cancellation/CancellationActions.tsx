@@ -38,7 +38,7 @@ export function CancellationActions({ contract }: { contract: Contract }) {
           In Kalender (.ics)
         </Button>
       </div>
-      <p className="mt-2.5 text-xs text-slate-400 dark:text-slate-500">
+      <p className="mt-2.5 text-xs text-stone-400 dark:text-stone-500">
         Erinnerung {settings.reminderLeadDays} Tage vor Fristende.
         {profileMissing && ' Tipp: Hinterlege deinen Namen & Adresse in den Einstellungen, damit das Schreiben vollständig ist.'}
       </p>

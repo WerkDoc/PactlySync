@@ -30,8 +30,8 @@ export function CategoryIcon({ category, className }: { category: ContractCatego
   return (
     <span
       className={cn(
-        'inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-600',
-        'dark:bg-white/5 dark:text-slate-300',
+        'inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-stone-100 text-stone-600',
+        'dark:bg-white/5 dark:text-stone-300',
         className,
       )}
     >

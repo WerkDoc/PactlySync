@@ -29,7 +29,7 @@ export function DashboardPage({ contracts, onOpen, onShowAll }: Props) {
   return (
     <div className="space-y-8 sm:space-y-10">
       <header>
-        <p className="text-sm text-slate-500 dark:text-slate-400">{greeting()} 👋</p>
+        <p className="text-sm text-stone-500 dark:text-stone-400">{greeting()} 👋</p>
         <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">Deine Verträge auf einen Blick</h1>
       </header>
 

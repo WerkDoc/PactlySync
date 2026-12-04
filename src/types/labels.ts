@@ -29,5 +29,5 @@ export const CATEGORY_COLORS: Record<ContractCategory, string> = {
   energy: 'bg-yellow-400',
   software: 'bg-violet-500',
   finance: 'bg-teal-500',
-  other: 'bg-slate-400',
+  other: 'bg-stone-400',
 };

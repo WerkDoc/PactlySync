@@ -76,8 +76,8 @@ export function ContractFormFields({ draft, amountText, errors, set, setAmountTe
                 className={cn(
                   'h-11 rounded-xl text-xs sm:text-sm font-medium tabular-nums ring-1 transition',
                   draft.cancellationPeriodDays === d
-                    ? 'bg-slate-900 text-white ring-slate-900 dark:bg-white dark:text-slate-900 dark:ring-white'
-                    : 'text-slate-600 ring-slate-200 hover:bg-slate-50 dark:text-slate-300 dark:ring-white/10 dark:hover:bg-white/5',
+                    ? 'bg-stone-900 text-white ring-stone-900 dark:bg-white dark:text-stone-900 dark:ring-white'
+                    : 'text-stone-600 ring-stone-200 hover:bg-stone-50 dark:text-stone-300 dark:ring-white/10 dark:hover:bg-white/5',
                 )}
               >
                 {d === 0 ? 'Jederzeit' : `${d} T.`}
@@ -88,11 +88,11 @@ export function ContractFormFields({ draft, amountText, errors, set, setAmountTe
         <Err msg={errors.cancellationPeriodDays} />
       </Field>
 
-      <div className="rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200/60 dark:bg-white/[0.03] dark:ring-white/5">
+      <div className="rounded-2xl bg-stone-50 p-4 ring-1 ring-stone-200/60 dark:bg-white/[0.03] dark:ring-white/5">
         <label className="flex cursor-pointer items-start justify-between gap-4">
           <span>
             <span className="block text-sm font-medium">Monatlich kündbar nach Mindestlaufzeit</span>
-            <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">
+            <span className="mt-0.5 block text-xs text-stone-500 dark:text-stone-400">
               Gesetz für faire Verbraucherverträge: danach max. 1 Monat Kündigungsfrist.
             </span>
           </span>
@@ -104,7 +104,7 @@ export function ContractFormFields({ draft, amountText, errors, set, setAmountTe
           />
           <span
             aria-hidden
-            className="relative mt-0.5 h-6 w-11 shrink-0 rounded-full bg-slate-300 transition after:absolute after:left-0.5 after:top-0.5 after:size-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-emerald-500 peer-checked:after:translate-x-5 peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-500 dark:bg-white/15"
+            className="relative mt-0.5 h-6 w-11 shrink-0 rounded-full bg-stone-300 transition after:absolute after:left-0.5 after:top-0.5 after:size-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-brand-500 peer-checked:after:translate-x-5 peer-focus-visible:ring-2 peer-focus-visible:ring-brand-500 dark:bg-white/15"
           />
         </label>
         {draft.autoRenewsMonthlyAfterMinTerm && (

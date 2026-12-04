@@ -33,10 +33,10 @@ export function CategoryBreakdown({ shares }: { shares: CategoryShare<ContractCa
                     </span>
                     <span className="shrink-0 tabular-nums">
                       <span className="font-medium">{money(s.monthly)}</span>
-                      <span className="ml-2 inline-block w-10 text-right text-slate-400 dark:text-slate-500">{formatPercent(s.share)}</span>
+                      <span className="ml-2 inline-block w-10 text-right text-stone-400 dark:text-stone-500">{formatPercent(s.share)}</span>
                     </span>
                   </div>
-                  <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-white/5">
+                  <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-stone-100 dark:bg-white/5">
                     <div
                       className={`h-full rounded-full ${CATEGORY_COLORS[s.category]} transition-[width] duration-500`}
                       style={{ width: `${Math.max(s.share * 100, 2)}%` }}

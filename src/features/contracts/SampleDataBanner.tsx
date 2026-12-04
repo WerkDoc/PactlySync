@@ -9,8 +9,8 @@ export function SampleDataBanner({ contracts }: { contracts: Contract[] }) {
   if (sampleCount === 0) return null;
 
   return (
-    <div className="flex flex-col gap-3 rounded-2xl bg-emerald-50 px-4 py-3.5 ring-1 ring-emerald-600/10 sm:flex-row sm:items-center sm:justify-between dark:bg-emerald-500/[0.07] dark:ring-emerald-400/15">
-      <p className="flex items-start gap-2.5 text-sm text-emerald-900 dark:text-emerald-200">
+    <div className="flex flex-col gap-3 rounded-2xl bg-brand-50 px-4 py-3.5 ring-1 ring-brand-600/15 sm:flex-row sm:items-center sm:justify-between dark:bg-brand-500/[0.07] dark:ring-brand-400/15">
+      <p className="flex items-start gap-2.5 text-sm text-brand-900 dark:text-brand-200">
         <Sparkles className="mt-0.5 size-4 shrink-0" aria-hidden />
         <span>
           Du siehst {sampleCount} Beispielverträge. Probier alles aus – und lösche sie mit einem Klick, wenn du startklar bist.
