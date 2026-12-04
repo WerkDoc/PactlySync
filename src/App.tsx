@@ -40,7 +40,7 @@ export default function App() {
       {contracts === undefined ? (
         <div className="space-y-4" aria-busy="true">
           {[0, 1, 2].map((i) => (
-            <div key={i} className="h-28 animate-pulse rounded-2xl bg-slate-200/60 dark:bg-white/5" />
+            <div key={i} className="h-28 animate-pulse rounded-2xl bg-stone-200/60 dark:bg-white/5" />
           ))}
         </div>
       ) : route === 'contracts' ? (

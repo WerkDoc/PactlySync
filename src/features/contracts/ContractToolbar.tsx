@@ -19,7 +19,7 @@ export function ContractToolbar({ filter, onChange, categories }: Props) {
     <div className="space-y-3">
       <div className="flex gap-2">
         <div className="relative flex-1">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slate-400" aria-hidden />
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-stone-400" aria-hidden />
           <input
             type="search"
             value={filter.query}
@@ -33,7 +33,7 @@ export function ContractToolbar({ filter, onChange, categories }: Props) {
               type="button"
               onClick={() => set('query', '')}
               aria-label="Suche leeren"
-              className="absolute right-2 top-1/2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-white/5"
+              className="absolute right-2 top-1/2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-lg text-stone-400 hover:bg-stone-100 dark:hover:bg-white/5"
             >
               <X className="size-4" />
             </button>
@@ -41,7 +41,7 @@ export function ContractToolbar({ filter, onChange, categories }: Props) {
         </div>
         <label className="relative">
           <span className="sr-only">Sortierung</span>
-          <ArrowUpDown className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slate-400" aria-hidden />
+          <ArrowUpDown className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-stone-400" aria-hidden />
           <select
             value={filter.sort}
             onChange={(e) => set('sort', e.target.value as SortKey)}
@@ -66,8 +66,8 @@ export function ContractToolbar({ filter, onChange, categories }: Props) {
               className={cn(
                 'h-8 shrink-0 rounded-full px-3.5 text-sm font-medium transition',
                 active
-                  ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900'
-                  : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-white/5 dark:text-slate-300 dark:ring-white/10 dark:hover:bg-white/10',
+                  ? 'bg-stone-900 text-white dark:bg-white dark:text-stone-900'
+                  : 'bg-white text-stone-600 ring-1 ring-stone-200 hover:bg-stone-50 dark:bg-white/5 dark:text-stone-300 dark:ring-white/10 dark:hover:bg-white/10',
               )}
             >
               {cat === 'all' ? 'Alle' : CATEGORY_LABELS[cat]}

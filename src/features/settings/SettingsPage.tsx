@@ -16,8 +16,8 @@ export function SettingsPage({ contracts }: { contracts: Contract[] }) {
     <div className="space-y-8 sm:space-y-10">
       <header>
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Einstellungen</h1>
-        <p className="mt-1 flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
-          <ShieldCheck className="size-4 text-emerald-600 dark:text-emerald-400" aria-hidden />
+        <p className="mt-1 flex items-center gap-1.5 text-sm text-stone-500 dark:text-stone-400">
+          <ShieldCheck className="size-4 text-brand-600 dark:text-brand-400" aria-hidden />
           Privacy-First: Alles bleibt in der lokalen Datenbank deines Browsers.
         </p>
       </header>

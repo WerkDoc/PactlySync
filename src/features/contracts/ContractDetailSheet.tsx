@@ -66,18 +66,18 @@ export function ContractDetailSheet({ contract: c, onClose, onEdit }: Props) {
           <CategoryIcon category={c.category} className="size-12" />
           <div>
             <p className="text-3xl font-semibold tracking-tight tabular-nums">{money(monthlyCost(c))}</p>
-            <p className="text-sm text-slate-500 dark:text-slate-400">effektiv pro Monat</p>
+            <p className="text-sm text-stone-500 dark:text-stone-400">effektiv pro Monat</p>
           </div>
         </div>
 
-        <div className="rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200/60 dark:bg-white/[0.03] dark:ring-white/5">
+        <div className="rounded-2xl bg-stone-50 p-4 ring-1 ring-stone-200/60 dark:bg-white/[0.03] dark:ring-white/5">
           <div className="flex items-center justify-between gap-3">
-            <p className="text-sm text-slate-500 dark:text-slate-400">{cancelled ? 'Status' : 'Spätestens kündigen bis'}</p>
+            <p className="text-sm text-stone-500 dark:text-stone-400">{cancelled ? 'Status' : 'Spätestens kündigen bis'}</p>
             <DaysBadge status={status} daysLeft={info.daysLeft} />
           </div>
           {!cancelled && <p className="mt-1 text-2xl font-semibold tracking-tight tabular-nums">{formatDateDE(info.deadline)}</p>}
           {!cancelled && info.mode === 'monthly-after-min-term' && (
-            <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
+            <p className="mt-2 text-xs text-stone-500 dark:text-stone-400">
               Mindestlaufzeit vorbei: Nach dem Gesetz für faire Verbraucherverträge ist der Vertrag monatlich mit max. einem Monat Frist kündbar.
             </p>
           )}
@@ -85,16 +85,16 @@ export function ContractDetailSheet({ contract: c, onClose, onEdit }: Props) {
 
         {!cancelled && <CancellationActions contract={c} />}
 
-        <dl className="divide-y divide-slate-100 text-sm dark:divide-white/5">
+        <dl className="divide-y divide-stone-100 text-sm dark:divide-white/5">
           {rows.map(([k, v]) => (
             <div key={k} className="flex justify-between gap-4 py-3">
-              <dt className="text-slate-500 dark:text-slate-400">{k}</dt>
+              <dt className="text-stone-500 dark:text-stone-400">{k}</dt>
               <dd className="text-right font-medium tabular-nums">{v}</dd>
             </div>
           ))}
         </dl>
 
-        {c.notes && <p className="whitespace-pre-line rounded-2xl bg-slate-50 p-4 text-sm text-slate-600 dark:bg-white/[0.03] dark:text-slate-300">{c.notes}</p>}
+        {c.notes && <p className="whitespace-pre-line rounded-2xl bg-stone-50 p-4 text-sm text-stone-600 dark:bg-white/[0.03] dark:text-stone-300">{c.notes}</p>}
       </div>
     </SlideOver>
   );

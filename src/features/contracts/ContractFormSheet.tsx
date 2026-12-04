@@ -91,14 +91,14 @@ export function ContractFormSheet({ contract, onClose, onSaved }: Props) {
         {!isEdit && <TemplatePicker onPick={applyTemplate} />}
 
         {preview && (
-          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-slate-900 p-4 text-white dark:bg-white/[0.06]">
+          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-linear-to-br from-stone-900 to-[#3a2010] p-4 text-white ring-1 ring-brand-400/15">
             <div>
-              <p className="text-xs text-slate-400">Effektiv pro Monat</p>
-              <p className="mt-1 text-lg font-semibold tabular-nums">{money(preview.monthly)}</p>
+              <p className="text-xs text-brand-100/60">Effektiv pro Monat</p>
+              <p className="mt-1 text-lg font-semibold tabular-nums text-brand-300">{money(preview.monthly)}</p>
             </div>
             <div>
-              <p className="text-xs text-slate-400">Kündigen bis</p>
-              <p className="mt-1 text-lg font-semibold tabular-nums">{formatDateDE(preview.deadline.deadline)}</p>
+              <p className="text-xs text-brand-100/60">Kündigen bis</p>
+              <p className="mt-1 text-lg font-semibold tabular-nums text-brand-300">{formatDateDE(preview.deadline.deadline)}</p>
             </div>
           </div>
         )}

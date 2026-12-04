@@ -33,7 +33,7 @@ export function ContractsPage({ contracts, onOpen, onAdd }: Props) {
       <header className="flex items-end justify-between gap-4">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Verträge</h1>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-sm text-stone-500 dark:text-stone-400">
             {visible.length} von {contracts.length} · <span className="tabular-nums">{money(visibleMonthly)}</span> / Monat
           </p>
         </div>
@@ -60,7 +60,7 @@ export function ContractsPage({ contracts, onOpen, onAdd }: Props) {
             {visible.length === 0 ? (
               <EmptyState icon={SearchX} title="Keine Treffer" text="Passe Suche oder Filter an." />
             ) : (
-              <ul className="divide-y divide-slate-100 overflow-hidden rounded-2xl dark:divide-white/5">
+              <ul className="divide-y divide-stone-100 overflow-hidden rounded-2xl dark:divide-white/5">
                 {visible.map((c) => (
                   <ContractListItem key={c.id} contract={c} onOpen={() => onOpen(c.id!)} />
                 ))}

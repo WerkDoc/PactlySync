@@ -28,7 +28,7 @@ export function AppShell({ route, onNavigate, theme, onToggleTheme, onAdd, child
   return (
     <div className="min-h-dvh md:flex">
       {/* Desktop-Sidebar */}
-      <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col border-r border-slate-200/70 px-4 py-6 md:flex dark:border-white/5">
+      <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col border-r border-stone-200/70 px-4 py-6 md:flex dark:border-white/5">
         <Logo className="px-2" />
         <Button icon={Plus} onClick={onAdd} className="mt-8 w-full">
           Vertrag hinzufügen
@@ -43,8 +43,8 @@ export function AppShell({ route, onNavigate, theme, onToggleTheme, onAdd, child
               className={cn(
                 'flex h-10 items-center gap-3 rounded-xl px-3 text-sm font-medium transition-colors',
                 route === r
-                  ? 'bg-slate-900/[0.04] text-slate-900 dark:bg-white/[0.06] dark:text-white'
-                  : 'text-slate-500 hover:bg-slate-900/[0.03] hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.04] dark:hover:text-white',
+                  ? 'bg-stone-900/[0.04] text-stone-900 dark:bg-white/[0.06] dark:text-white'
+                  : 'text-stone-500 hover:bg-stone-900/[0.03] hover:text-stone-900 dark:text-stone-400 dark:hover:bg-white/[0.04] dark:hover:text-white',
               )}
             >
               <Icon className="size-[18px]" strokeWidth={1.75} aria-hidden />
@@ -53,7 +53,7 @@ export function AppShell({ route, onNavigate, theme, onToggleTheme, onAdd, child
           ))}
         </nav>
         <div className="mt-auto flex items-center justify-between gap-2 px-2">
-          <p className="flex items-center gap-1.5 text-xs text-slate-400 dark:text-slate-500">
+          <p className="flex items-center gap-1.5 text-xs text-stone-400 dark:text-stone-500">
             <Lock className="size-3.5" aria-hidden /> 100 % lokal gespeichert
           </p>
           <IconButton icon={themeIcon} label={themeLabel} onClick={onToggleTheme} />
@@ -62,7 +62,7 @@ export function AppShell({ route, onNavigate, theme, onToggleTheme, onAdd, child
 
       <div className="min-w-0 flex-1">
         {/* Mobile Top-Bar */}
-        <header className="sticky top-0 z-30 flex items-center justify-between border-b border-slate-200/60 bg-slate-50/80 px-4 pb-2 pt-[max(0.5rem,env(safe-area-inset-top))] backdrop-blur-xl md:hidden dark:border-white/5 dark:bg-slate-950/80">
+        <header className="sticky top-0 z-30 flex items-center justify-between border-b border-stone-200/60 bg-stone-50/80 px-4 pb-2 pt-[max(0.5rem,env(safe-area-inset-top))] backdrop-blur-xl md:hidden dark:border-white/5 dark:bg-stone-950/80">
           <Logo />
           <IconButton icon={themeIcon} label={themeLabel} onClick={onToggleTheme} />
         </header>
@@ -73,7 +73,7 @@ export function AppShell({ route, onNavigate, theme, onToggleTheme, onAdd, child
       {/* Mobile Bottom-Navigation */}
       <nav
         aria-label="Hauptnavigation"
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200/70 bg-white/85 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl md:hidden dark:border-white/5 dark:bg-slate-900/85"
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-stone-200/70 bg-white/85 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl md:hidden dark:border-white/5 dark:bg-stone-900/85"
       >
         <div className="mx-auto grid max-w-md grid-cols-4 items-center">
           {NAV.slice(0, 2).map((item) => (
@@ -84,7 +84,7 @@ export function AppShell({ route, onNavigate, theme, onToggleTheme, onAdd, child
               type="button"
               onClick={onAdd}
               aria-label="Vertrag hinzufügen"
-              className="-mt-6 inline-flex size-14 items-center justify-center rounded-2xl bg-slate-900 text-white shadow-lg shadow-slate-900/20 transition active:scale-95 dark:bg-emerald-500 dark:text-slate-950 dark:shadow-emerald-500/20"
+              className="-mt-6 inline-flex size-14 items-center justify-center rounded-2xl bg-linear-to-b from-brand-400 to-brand-500 text-stone-950 shadow-lg shadow-brand-600/30 transition active:scale-95"
             >
               <Plus className="size-6" strokeWidth={2} />
             </button>
@@ -104,7 +104,7 @@ function BottomNavItem({ label, icon: Icon, active, onClick }: { label: string; 
       aria-current={active ? 'page' : undefined}
       className={cn(
         'flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors',
-        active ? 'text-slate-900 dark:text-white' : 'text-slate-400 dark:text-slate-500',
+        active ? 'text-stone-900 dark:text-white' : 'text-stone-400 dark:text-stone-500',
       )}
     >
       <Icon className="size-[22px]" strokeWidth={active ? 2 : 1.75} aria-hidden />
