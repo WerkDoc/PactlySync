@@ -14,13 +14,16 @@ interface Props {
 
 const NOTICE_PRESETS = [0, 14, 30, 90];
 
+/** Autofokus nur mit Maus/Trackpad – auf Touch-Geräten würde sonst sofort die Tastatur aufgehen. */
+const hasFinePointer = () => typeof window !== 'undefined' && window.matchMedia('(pointer: fine)').matches;
+
 const Err = ({ msg }: { msg?: string }) => (msg ? <span className="mt-1 block text-xs text-rose-600 dark:text-rose-400">{msg}</span> : null);
 
 export function ContractFormFields({ draft, amountText, errors, set, setAmountText }: Props) {
   return (
     <div className="space-y-5">
       <Field label="Bezeichnung *">
-        <input className={inputClass} value={draft.name} onChange={(e) => set('name', e.target.value)} placeholder="z. B. Netflix Standard" autoFocus />
+        <input className={inputClass} value={draft.name} onChange={(e) => set('name', e.target.value)} placeholder="z. B. Netflix Standard" autoFocus={hasFinePointer()} />
         <Err msg={errors.name} />
       </Field>
 

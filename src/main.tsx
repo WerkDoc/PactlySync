@@ -7,6 +7,19 @@ import './index.css';
 
 registerSW({ immediate: true });
 
+// iOS Safari ignoriert user-scalable=no – Pinch-Zoom zusätzlich per Gesten-Events unterbinden
+const preventDefault = (e: Event) => e.preventDefault();
+for (const type of ['gesturestart', 'gesturechange', 'gestureend']) {
+  document.addEventListener(type, preventDefault, { passive: false });
+}
+document.addEventListener(
+  'touchmove',
+  (e) => {
+    if (e.touches.length > 1) e.preventDefault();
+  },
+  { passive: false },
+);
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <SettingsProvider>

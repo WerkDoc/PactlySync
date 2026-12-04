@@ -18,8 +18,10 @@ export function useHashRoute() {
     return () => window.removeEventListener('hashchange', onChange);
   }, []);
 
+  // replaceState statt neuem History-Eintrag: kein „Zurück“-Wischen vom linken Rand
   const navigate = useCallback((r: Route) => {
-    window.location.hash = `/${r}`;
+    window.history.replaceState(null, '', `#/${r}`);
+    setRoute(r);
     window.scrollTo({ top: 0 });
   }, []);
 

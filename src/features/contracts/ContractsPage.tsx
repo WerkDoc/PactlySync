@@ -37,9 +37,12 @@ export function ContractsPage({ contracts, onOpen, onAdd }: Props) {
             {visible.length} von {contracts.length} · <span className="tabular-nums">{money(visibleMonthly)}</span> / Monat
           </p>
         </div>
-        <Button icon={Plus} onClick={onAdd} className="hidden sm:inline-flex md:hidden">
-          Hinzufügen
-        </Button>
+        {/* Nur Tablet: Smartphone hat den +-Button unten, Desktop die Sidebar */}
+        <div className="hidden sm:block md:hidden">
+          <Button icon={Plus} onClick={onAdd}>
+            Hinzufügen
+          </Button>
+        </div>
       </header>
 
       <SampleDataBanner contracts={contracts} />
