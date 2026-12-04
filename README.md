@@ -1,5 +1,7 @@
 # PactlySync
 
+![PactlySync](docs/banner.jpg)
+
 **Abo- & Vertrags-Wächter** – eine datenschutzfreundliche PWA zur Verwaltung von Abonnements, Verträgen und Kündigungsfristen.
 Alle Daten bleiben zu 100 % lokal im Browser (IndexedDB). Kein Konto, kein Bank-Login, kein Server.
 
