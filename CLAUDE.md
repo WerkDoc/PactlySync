@@ -24,3 +24,5 @@ src/
 ├── db/                  # Dexie.js Schema & Datenbank-Helper
 ├── lib/                 # Reine Berechnungslogik (Monatskosten-Normalisierung, Fristen-Rechner)
 └── types/               # TypeScript Interfaces & Enums
+
+„Erstelle außerdem eine .github/workflows/deploy.yml für das automatische Deployment auf GitHub Pages und setze in der vite.config.ts den base-Pfad auf '/PactlySync/'.”
