@@ -22,9 +22,50 @@
 @layer base {
   html {
     -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    /* Kein Doppeltipp-Zoom, kein Gummiband-/Wisch-Navigieren */
+    touch-action: pan-x pan-y;
+    overscroll-behavior: none;
   }
   body {
     @apply bg-stone-50 text-stone-900 antialiased dark:bg-stone-950 dark:text-stone-100;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+    /* App-Gefühl: nichts markierbar, kein Kontextmenü bei langem Tippen */
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  /* Eingabefelder bleiben bearbeitbar und markierbar */
+  input,
+  textarea,
+  select {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
+  img {
+    -webkit-user-drag: none;
+  }
+  /* iOS rendert native Selects/Datumsfelder ohne Rahmen – einheitlich selbst gestalten */
+  select {
+    -webkit-appearance: none;
+    appearance: none;
+    padding-right: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2378716c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.85rem center;
+    background-size: 1rem;
+  }
+  input[type='date'] {
+    -webkit-appearance: none;
+    appearance: none;
+    display: flex;
+    align-items: center;
+    text-align: left;
+  }
+  input[type='date']::-webkit-date-and-time-value {
+    text-align: left;
   }
   input[type='date']::-webkit-calendar-picker-indicator {
     @apply cursor-pointer opacity-60 dark:invert;

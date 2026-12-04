@@ -18,13 +18,13 @@ export function ContractToolbar({ filter, onChange, categories }: Props) {
   return (
     <div className="space-y-3">
       <div className="flex gap-2">
-        <div className="relative flex-1">
+        <div className="relative min-w-0 flex-1">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-stone-400" aria-hidden />
           <input
             type="search"
             value={filter.query}
             onChange={(e) => set('query', e.target.value)}
-            placeholder="Suchen nach Name, Anbieter, Kundennr. …"
+            placeholder="Suchen …"
             aria-label="Verträge durchsuchen"
             className={cn(inputClass, 'pl-10 pr-10 [&::-webkit-search-cancel-button]:hidden')}
           />
@@ -40,12 +40,12 @@ export function ContractToolbar({ filter, onChange, categories }: Props) {
           )}
         </div>
         <label className="relative">
-          <span className="sr-only">Sortierung</span>
+          <span className="sr-only">Sortieren nach</span>
           <ArrowUpDown className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-stone-400" aria-hidden />
           <select
             value={filter.sort}
             onChange={(e) => set('sort', e.target.value as SortKey)}
-            className={cn(inputClass, 'w-auto appearance-none pl-10 pr-4')}
+            className={cn(inputClass, 'w-auto pl-10 pr-10')}
           >
             {Object.entries(SORT_LABELS).map(([k, v]) => (
               <option key={k} value={k}>{v}</option>

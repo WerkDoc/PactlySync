@@ -10,8 +10,8 @@ export interface ContractFilter {
 }
 
 export const SORT_LABELS: Record<SortKey, string> = {
-  deadline: 'Nächste Frist',
-  cost: 'Höchste Kosten',
+  deadline: 'Frist',
+  cost: 'Kosten',
   name: 'Name',
 };
 

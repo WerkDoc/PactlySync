@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { cn } from '../lib/cn';
 
 export const inputClass = cn(
-  'h-11 w-full rounded-xl bg-white px-3.5 text-sm text-stone-900 ring-1 ring-stone-200 transition',
+  'h-11 w-full rounded-xl bg-white px-3.5 text-base text-stone-900 sm:text-sm ring-1 ring-stone-200 transition',
   'placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-brand-500',
   'dark:bg-stone-950/50 dark:text-stone-100 dark:ring-white/10 dark:placeholder:text-stone-500',
 );
